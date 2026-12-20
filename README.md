@@ -85,6 +85,8 @@ La documentación del trabajo, con los objetivos, el mapa del sitio, las decisio
 
 ## Versión publicada
 
-https://github.com/abigarella-dev/master-01-assignment-html
+https://abigarella-dev.github.io/master-01-assignment-html/
+
+Repositorio: https://github.com/abigarella-dev/master-01-assignment-html
 
 ---
