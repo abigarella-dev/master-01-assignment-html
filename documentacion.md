@@ -71,6 +71,8 @@ He utilizado Claude (Anthropic) como apoyo durante el trabajo:
 
 ## 5. Versión publicada
 
-https://github.com/abigarella-dev/master-01-assignment-html/
+https://abigarella-dev.github.io/master-01-assignment-html/
+
+Repositorio: https://github.com/abigarella-dev/master-01-assignment-html
 
 ---
