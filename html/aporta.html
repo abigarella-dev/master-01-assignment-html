@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aporta | Las Noches de Idella</title>
+    <meta name="description" content="Haz tu aportación al cine de verano de Elda, elige tu recompensa y vota la ubicación.">
+</head>
+<body>
+    <header>
+        <nav label="Menú principal">
+            <p id="menu"><strong>Menú</strong></p>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="proyecto.html">Sobre el proyecto</a></li>
+                <li><a href="recompensas.html">Recompensas</a></li>
+                <li><a href="aporta.html">Aporta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <h1>Las Noches de Idella</h1>
+
+        <section>
+            <h2>Aporta para encender la pantalla</h2>
+            <p>Estás a un paso de formar parte de las primeras noches de cine al aire libre. Elige cómo quieres colaborar y rellana tus datos.</p>
+            <p>Antes de decidir, puedes <a href="recompensas.html">consultar todas las recompensas y lo que incluye cada nivel</a>.</p>
+            <p><em>Los campos marcados con * son obligatorios.</em></p>
+
+            <form action="gracias.html" method="get">
+                <fieldset>
+                    <legend>Tus datos</legend>
+
+                    <p>
+                        <label for="nombre">Nombre y apellidos *</label><br>
+                        <input type="text" id="nombre" name="apellidos" autocomplete="name" minlength="3" maxlength="60" placeholder="Nombre Apellidos" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Correo Electrónico *</label><br>
+                        <input type="email" id="email" name="email" autocomplete="email" placeholder="ejemplo@gmail.com" required>
+                    </p>
+
+                    <p>
+                        <label for="telefono">Teléfono</label><br>
+                        <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="xxx xxx xxx">
+                    </p>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Elige tu recompensa *</legend>
+
+                    <p>
+                        <input type="radio" id="donacion" name="recompensa" value="donacion" required>
+                        <label for="donacion">Donación libre (desde 1 €)</label>                       
+                    </p>
+
+                    <p>
+                        <input type="radio" id="aparadora" name="recompensa" value="aparadora">
+                        <label for="aparadora">Aparadora (10 €): entrada y palomitas</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="cortador" name="recompensa" value="cortador">
+                        <label for="cortador">Cortador (30 €): abono de temporada</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="patronista" name="recompensa" value="patronista">
+                        <label for="patronista">Patronista (60 €): abono y tu nombre en una silla</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="maestro" name="recompensa" value="maestro">
+                        <label for="maestro">Maestro zapatero (150 €): lo anterior, un acompañante y elegir película</label>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tu aportación</legend>
+
+                    <p>
+                        <label for="cantidad">Cantidad en euros *</label><br>
+                        <input type="number" id="cantidad" name="cantidad" min="1" step="1" placeholder="Euros" required>
+                    </p>
+
+                    <p>
+                        <label for="pago">Forma de pago</label><br>
+                        <select id="pago" name="pago">
+                            <option value="bizum">Bizum</option>
+                            <option value="tarjeta">Tarjeta</option>
+                            <option value="transferencia">Transferencia</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="mensaje">Un mensaje o una película que te gustaría ver</label><br>
+                        <textarea id="mensaje" name="mensaje" rows="4" cols="40" maxlength="300" placeholder="Escribe aquí..."></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="reset">Borrar</button>
+                    <button type="submit">Enviar aportación</button>
+                </p>
+            </form>
+        </section>
+
+        <section id="votar">
+            <h2>Vota dónde estará el cine</h2>
+            <p>Puedes votar aunque no hagas ninguna aportación.</p>
+
+            <form action="gracias.html" method="get">
+                <fieldset>
+                    <legend>¿Dónde quieres el cine de verano?</legend>
+                    <p>
+                        <input type="radio" id="plaza-mayor" name="ubicacion" value="plaza-mayor" required>
+                        <label for="plaza-mayor">Plaza Mayor</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="plaza-castelar" name="ubicacion" value="plaza-castelar">
+                        <label for="plaza-castelar">Plaza Castelar</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="plaza-sagasta" name="ubicacion" value="plaza-sagasta">
+                        <label for="plaza-sagasta">Plaza Sagasta</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="plaza-arriba" name="ubicacion" value="plaza-arriba">
+                        <label for="plaza-arriba">Plaza de Arriba</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="jardin-musica" name="ubicacion" value="jardin-musica">
+                        <label for="jardin-musica">Jardín de la Música</label>
+                    </p>
+                </fieldset>
+                <p><button type="submit">Enviar mi voto</button></p>
+            </form>
+        </section>
+    </main>
+
+        <hr>
+
+    <footer>
+        <p>© 2026 Las Noches de Idella</p>
+    </footer>
+</body>
+</html>
